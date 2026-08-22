@@ -23,7 +23,8 @@ omarchy-mini-jcw-theme/
 │   └── 10-pit-lane-sunset.jpg
 ├── colors.toml
 ├── icons.theme
-└── keyboard.rgb
+├── keyboard.rgb
+└── preview.png
 ```
 
 ## Installation
