@@ -1,0 +1,49 @@
+# Mini JCW 2026 — Midnight Black metallic, Chili Red 851, Carbon Black interior
+mode = "dark"
+
+# Chili Red (MINI paint 851), JCW signature
+accent = "#C8102E"
+
+# Carbon-black cabin with a red-lit OLED selection
+selection = "#2A1216"
+muted = "#3C3C40"
+
+# Midnight Black Metallic (A94)
+background = "#0B0B0D"
+dark_background = "#070708"
+darker_background = "#040405"
+# Piano black / anthracite headliner
+lighter_background = "#1A1A1C"
+
+# Aluminum toggle-bar / Vescin highlight
+foreground = "#D8D8DA"
+dark_foreground = "#6A6A70"
+light_foreground = "#ECECEE"
+bright_foreground = "#F6F6F8"
+
+# Chili Red 851
+red = "#C8102E"
+# JCW heritage gold badge
+yellow = "#C9A227"
+# Brake-caliper / stitching warmth
+orange = "#E03A28"
+# British Racing Green nod
+green = "#2F6B4F"
+# Cool HUD / OLED silver
+cyan = "#8A9AA8"
+# Midnight metallic blue-grey
+blue = "#3A4658"
+# Rally burgundy
+magenta = "#9A2438"
+# Carbon brown
+brown = "#3A2424"
+
+bright_red = "#E31C3D"
+bright_yellow = "#E0C04A"
+bright_green = "#4A9A6E"
+bright_cyan = "#B4C4CC"
+bright_blue = "#5A6A80"
+bright_magenta = "#C44A5C"
+
+hyprland_active_border = "rgba(c8102eee) rgba(8b0a1aee) 45deg"
+hyprland_inactive_border = "rgba(1a1a1caa)"
